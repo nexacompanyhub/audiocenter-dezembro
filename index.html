@@ -106,7 +106,7 @@ textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:
   <img class="logo" src="m/logo.png" alt="AudioCenter Aparelhos Auditivos" width="520" height="181">
   <div class="eyebrow">Conteúdo do Instagram · aprovação</div>
   <h1>Dezembro na AudioCenter, <em>post a post</em></h1>
-  <p class="intro">Aqui está tudo o que vai ao ar de 04/12 a 31/12: a arte pronta (vídeo ou imagem), a data, a legenda e as hashtags. Em cada post, toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar: fica salvo aqui no link e a NEXA vê na hora.</p>
+  <p class="intro">Aqui está tudo o que vai ao ar de 04/12 a 01/01: a arte pronta (vídeo ou imagem), a data, a legenda e as hashtags. Em cada post, toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar: fica salvo aqui no link e a NEXA vê na hora.</p>
   <label class="nome">Seu nome <input id="nomeCliente" type="text" autocomplete="name" placeholder="Para sabermos quem aprovou"></label>
   <div class="semana" aria-label="A semana da AudioCenter">
     <div class="sd"><span class="sd-d">segunda</span><b>Oferta + Boa semana</b><span>Post de aparelhos Argosy e story de boa semana às 8h.</span></div>
@@ -130,7 +130,7 @@ textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:
 
 <main><div class="wrap">
   <section class="feed" aria-labelledby="tFeed">
-    <h2 id="tFeed">Como o feed fica no fim de dezembro</h2>
+    <h2 id="tFeed">Como o feed fica na virada do ano</h2>
     <p>Organizamos o feed em blocos de 3 posts: uma linha azul, uma linha verde, e assim por diante. O mais recente aparece no topo, como no Instagram. Toque numa imagem para ir até o post.</p>
     <div class="grade" id="grade"></div>
     <div class="legcor"><span><i style="background:var(--azul)"></i>Bloco azul</span><span><i style="background:var(--limao)"></i>Bloco verde</span></div>
@@ -335,7 +335,7 @@ textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:
     f.forEach(p => {
       const a = el("a"); a.href = "#p-" + p.id; a.setAttribute("aria-label", p.titulo + ", " + p.dia);
       const im = document.createElement("img"); im.src = p.feed; im.loading = "lazy"; im.alt = "";
-      a.append(im, el("small", "", p.data.slice(8) + "/12"));
+      a.append(im, el("small", "", p.data.slice(8) + "/" + p.data.slice(5,7)));
       a.addEventListener("click", ev => { if (filtro !== "todos") { filtro = "todos"; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.f === "todos")); render(); } });
       g.appendChild(a);
     });

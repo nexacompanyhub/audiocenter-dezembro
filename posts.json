@@ -582,5 +582,44 @@
   "hora": "11h30",
   "dia": "quinta, 31/12",
   "feed": "m/R3112_grid.jpg"
+ },
+ {
+  "id": "S0101",
+  "data": "2027-01-01",
+  "tipo": "Stories",
+  "titulo": "Feliz Ano Novo (foto da Dra.)",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/S0101.mp4",
+    "poster": "m/S0101.jpg"
+   }
+  ],
+  "copy": "Story de Ano Novo, sexta 01/01.\nEm movimento (vídeo de 8 s). Marcar @renataaapimenta com o sticker de menção.",
+  "hashtags": "",
+  "obs": "",
+  "cor": "",
+  "hora": "",
+  "dia": "sexta, 01/01/2027",
+  "feed": null
+ },
+ {
+  "id": "E0101",
+  "data": "2027-01-01",
+  "tipo": "Estático",
+  "titulo": "Feliz Ano Novo",
+  "midia": [
+   {
+    "t": "i",
+    "src": "m/E0101.jpg"
+   }
+  ],
+  "copy": "Feliz Ano Novo! 🥂\n\nQue 2027 venha com mais conversas, mais encontros e mais momentos bem ouvidos, ao lado de quem você ama.\n\nObrigada pela confiança em 2026. Seguimos juntos neste novo ano.\n\nCom carinho, Dra. Renata Pimenta (@renataaapimenta) e toda a equipe AudioCenter.",
+  "hashtags": "#AudioCenter #Argosy #AparelhoAuditivo #SaúdeAuditiva #Fonoaudiologia #Uberaba #UberabaMG",
+  "obs": "Primeiro post de 2027: fecha a linha azul do feed.",
+  "cor": "B",
+  "hora": "",
+  "dia": "sexta, 01/01/2027",
+  "feed": "m/E0101.jpg"
  }
 ]
